@@ -1,3 +1,5 @@
+Some details about the technical flow of i/o between the user, browser, server, and database.
+
 # Edit an existing point
 
 1. Select a venue from a table or a map, on a dedicated "start" page.

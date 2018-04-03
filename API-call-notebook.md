@@ -4,7 +4,7 @@ API docs at http://fishfry.codeforpgh.com/apidocs/
 
 ## Unpublish fish fries
 
-*getting the map ready for next year
+*use this to set `publish` and `validated` properties to `false`, to get help the map ready for next year*
 
 ```shell
 

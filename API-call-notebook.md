@@ -38,3 +38,31 @@ $headers = array("accept: application/json", "content-type: application/json", '
             print $rc . " After sending <BR>";
             curl_close($ch);
 ```
+Update field code
+
+            ini_set("allow_url_fopen", TRUE);
+            ini_set("allow_url_include", TRUE);
+            $filename = 'http://fishfry.codeforpgh.com/api/fishfries/';
+
+            // Read JSON file
+            $json = file_get_contents($filename);
+
+            //Decode JSON
+            $json_data = json_decode($json, true);
+
+
+
+            for ($i = 0; $i < sizeof($json_data['features']); $i++) {
+                //$features = $json_data['features'][$i];
+                $VENUE_ID = $json_data['features'][$i]['id'];
+                $json_data['features'][$i]['properties']['publish'] = false;
+                $json_data['features'][$i]['properties']['validated'] = false;
+                $features = json_encode($json_data['features'][$i]);
+                //$geometry = "'" . json_encode($json_data['features'][$i]['geometry']) . "'";
+                $contents = $features ;
+                print $VENUE_ID . "<BR>";
+                print $contents . "<BR>";
+
+//call to curl code
+
+            }
